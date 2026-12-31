@@ -11,7 +11,7 @@
         "bootstrap": "^5.3.9",
         "decap-cms-app": "^3.20.0",
         "fslightbox-react": "^2.1.1",
-        "gatsby": "^5.16.1",
+        "gatsby": "^5.16.2",
         "gatsby-plugin-catch-links": "^5.16.1",
         "gatsby-plugin-decap-cms": "^4.0.4",
         "gatsby-plugin-google-analytics": "^5.16.1",
