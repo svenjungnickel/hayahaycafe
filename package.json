@@ -28,7 +28,7 @@
         "gatsby-remark-images": "^7.16.1",
         "gatsby-remark-relative-images": "^2.0.5",
         "gatsby-source-filesystem": "^5.16.1",
-        "gatsby-transformer-remark": "^6.16.0",
+        "gatsby-transformer-remark": "^6.16.1",
         "gatsby-transformer-sharp": "^5.16.0",
         "gatsby-transformer-yaml": "^5.16.0",
         "graphql": "^16.15.0",
